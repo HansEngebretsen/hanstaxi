@@ -1,6 +1,8 @@
 # `hanstaxi`
 
-When's the next West Seattle water taxi? The next sailing each way, a countdown to departure, and where the boat is right now.
+When's the next taxi? When should Hans leave and block his calendar to bike to the water taxi in time?
+
+The next sailing each way, a countdown to departure, and where the boat is right now.
 
 
 <div align="center">
